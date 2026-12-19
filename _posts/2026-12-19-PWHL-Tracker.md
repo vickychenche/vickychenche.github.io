@@ -28,7 +28,7 @@ Under the hood, it's pretty simple. A small background script checks the PWHL's 
 
 The part I ended up liking the most is the floating score card. Whenever a game is on, a small card sits in the top-right corner of whatever page you're already reading and follows you as you switch tabs. It shows the score, the period, the clock, who scored, and the latest plays. You can drag it out of the way, or leave it slightly faded until you hover over it so it doesn't get annoying while you're working.
 
-![PWHL Tracker floating live score overlay card]({{ "/images/pwhl-overlay.png" | relative_url }})
+![PWHL Tracker floating live score overlay card]({{ "/images/pwhl-overlay-live.png" | relative_url }})
 
 *The live score card sitting in the corner while you browse.*
 
