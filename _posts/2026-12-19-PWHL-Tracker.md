@@ -1,4 +1,4 @@
-# My PWHL Tracker
+# PWHL Tracker
 
 I've played hockey since I was a kid, and it's still one of my favourite things in the world. It taught me about passion, grit, and showing up when things get hard, and those are skills I still use every day. But for girls, there was never a sustainable professional career waiting at the end of it.
 
